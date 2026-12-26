@@ -2,7 +2,7 @@
 
 **Standard Edition 1.0 for Atari XL/XE · PAL · 64 KB · One player**
 
-[Download the game and player guide](https://github.com/arekbr/Raid-on-fort-Knox-standard--Atari-8bit-PAL-Release/raw/refs/heads/main/release/raid-on-fort-knox-atari-1.0.zip) · [Read the guide](PLAY.txt)
+[**Download the game**](release/raid-on-fort-knox-atari-1.0.zip?raw=1) · [Player guide](PLAY.txt) · [SHA-256](release/SHA256SUMS)
 
 Empty the three vaults on the left and bring the gold back to the dollar
 sign above the starting shaft. You can carry one bar at a time. The guards
@@ -82,8 +82,8 @@ your `ATARIXL.ROM` and `ATARIBAS.ROM` images. For offline use, choose
 an emulator build with automatic ROM downloads disabled.
 
 `make release` runs `make check` and writes the player ZIP and
-`SHA256SUMS` to `build/`. The SHA-256 digest of the 1.0 download is
-`cc0ace2613b212d6dc5b5c6298b8bf15c8f6722e167f1468ca5156885e7dc348`.
+`SHA256SUMS` to `build/`. The digest of the 1.0 download is in
+[release/SHA256SUMS](release/SHA256SUMS).
 
 ## Credits
 
@@ -96,3 +96,11 @@ The port uses the [Oscar64 Atari XL/XE library](https://github.com/arekbr/oscar6
 The player ZIP includes the [GNU General Public License, version 3](licenses/GPL-3.0.txt) supplied with both projects.
 
 Hold **C** on the title screen to read the [credits](docs/credits.png). Release it to return to the same level selection.
+
+## License
+
+Our own code in this repository is available under the [MIT License](LICENSE). That covers the source, tools, tests and build files.
+
+The license does not cover the Raid on Fort Knox name, graphics, sound or maze data, including the copies in the player ZIP and the screenshots. Rights in the original game belong to their owners. Original game (C) Commodore 1982. This is a free fan-made port, not affiliated with or endorsed by Commodore.
+
+Oscar64 and the Atari XL/XE library keep their own license: [licenses/GPL-3.0.txt](licenses/GPL-3.0.txt).
