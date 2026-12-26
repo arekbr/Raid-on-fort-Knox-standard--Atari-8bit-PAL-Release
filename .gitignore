@@ -1,0 +1,10 @@
+/.tools/
+/.venv/
+/build/
+__pycache__/
+*.pyc
+.DS_Store
+*.xex
+*.XEX
+*.zip
+!/release/raid-on-fort-knox-atari-1.0.zip

@@ -1,0 +1,67 @@
+RAID ON FORT KNOX
+Standard Edition 1.0 for Atari XL/XE
+PAL | 64 KB RAM
+
+THE HEIST
+
+Take the gold from the three vaults on the left. Return to the dollar
+sign above your starting position with one bar at a time. Clear all
+three vaults to earn a bonus and move on to the next maze.
+
+GETTING STARTED
+
+Load ROFK.XEX with a loader that runs INIT segments. The game switches
+off BASIC before it loads the maze data. In an emulator, choose an
+Atari XL/XE with PAL timing and at least 64 KB of RAM.
+
+In Atari800, F4 acts as START. You can also launch the game with
+
+    atari800 -xl -pal -nobasic -run ROFK.XEX
+
+CONTROLS
+
+Choose a level    Space cycles through starting levels 1 to 4
+Read credits      Hold C on the title screen
+Start a game      START or Fire on a joystick in port 1
+Move              Joystick in port 1 or the following keys
+
+                         P  up
+                left  L     ;  right
+                         .  down
+
+YOUR FIRST RUN
+
+Start on level 1. Go down the shaft on the right and take the first
+left. You keep moving until you hit an obstacle. Hold the next
+direction just before a junction to make the turn.
+
+Approach the gold from the left. A wide symbol represents two bars
+and a narrow one represents one. When the timer appears at the
+bottom of the screen, return to the shaft and go all the way up
+to the dollar sign.
+
+SCORING AND SURVIVAL
+
+Picking up a bar makes the guards faster. Each unit left on the
+meter is worth one point when you get back. You can still deliver
+the gold after time runs out, but the guards speed up again.
+
+The bonus for clearing a maze is 100 points per guard. Each new
+maze adds a guard, up to seven. Each vault starts with one bar per
+guard. Only six bars fit on the screen. The seventh becomes visible
+when you reach the last pair.
+
+You have three lives. Reach 1,000 points to earn one extra life.
+Your high score lasts until you reload or reset the game.
+
+CREDITS
+
+Original VIC-20 game developed by John Moynihan.
+Original game (C) Commodore 1982.
+
+Built with Oscar64 by drmortalwombat and contributors.
+The port uses the Oscar64 Atari XL/XE library.
+See GPL-3.0.txt for the license supplied with both projects.
+
+Source code and build instructions
+https://github.com/arekbr/Raid-on-fort-Knox-standard--Atari-8bit-PAL-Release
